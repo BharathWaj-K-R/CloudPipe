@@ -1,0 +1,1 @@
+CloudPipe: an AWS-compatible document pipeline using Java 21, Spring Boot, S3, SQS, DynamoDB, SNS, and Moto for local emulation.
